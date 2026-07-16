@@ -1,71 +1,204 @@
----
-title: Kspace
-description: A rocket propulsion laboratory
----
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kspace</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+    :root {
+        --fg: rgba(255,255,255,0.95);
+        --muted: rgba(255,255,255,0.65);
+        --line: rgba(255,255,255,0.12);
+    }
+    @font-face {
+        font-family: "NBG-UltraLight";
+        src: url("./font/NanumBarunGothicUltraLightSubset.woff2") format("woff2");
+    }
+
+    @font-face {
+        font-family: "NBG-Light";
+        src: url("./font/NanumBarunGothicLightSubset.woff2") format("woff2");
+    }
+
+    @font-face {
+        font-family: "NBG-Regular";
+        src: url("./font/NanumBarunGothicSubset.woff2") format("woff2");
+    }
+
+    @font-face {
+        font-family: "NBG-Bold";
+        src: url("./font/NanumBarunGothicBoldSubset.woff2") format("woff2");
+    }
+
+    
+    html, body {
+        margin: 0;
+        width: 100%;
+        height: 100%;
+        background: #000;
+        color: var(--fg);
+        font-family:
+            "NBG-Regular",
+            sans-serif;
+    }
+
+    body {
+        overflow-x: hidden;
+    }
+
+    /* Optional background image */
+    .hero {
+        position: relative;
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        background:
+            linear-gradient(
+                to bottom,
+                rgba(0,0,0,0.05),
+                rgba(0,0,0,0.95)
+            ),
+            url("bg.jpg");
+        background-size: cover;
+        background-position: center;
+    }
+
+    .hero::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background:
+            radial-gradient(
+                circle at center,
+                rgba(255,255,255,0.03),
+                transparent 60%
+            );
+        pointer-events: none;
+    }
+
+    .content {
+        position: relative;
+        z-index: 2;
+        max-width: 900px;
+        padding: 2rem;
+        transform: translateY(2vh);
+    }
+
+    .logo {
+        width: 90px;
+        height: 90px;
+        margin-bottom: 2rem;
+        opacity: 0.9;
+    }
+
+    h1 {
+        font-family: "NBG-Regular", sans-serif;
+        font-size: clamp(3rem, 8vw, 5.5rem);
+        font-weight: 300;
+        letter-spacing: 0.05em;
+        margin-bottom: 1.5rem;
+    }
+
+    .tagline {
+        font-family: "NBG-UltraLight", sans-serif;
+        font-size: clamp(1.1rem, 1.8vw, 1.5rem);
+        color: var(--muted);
+        line-height: 1.8;
+        margin-bottom: 3rem;
+    }
+
+    .tagline em {
+        color: var(--fg);
+        font-style: italic;
+    }
+
+    .divider {
+        width: 100%; /* 1000px; 72px; */
+        height: 1px;
+        background: var(--line);
+        margin: 0 auto 3rem auto;
+    }
+
+    .statement {
+        font-family: "NBG-UltraLight", sans-serif;
+        font-size: clamp(1.4rem, 3vw, 2.3rem);
+        line-height: 1.7;
+        font-weight: 300;
+        margin-bottom: 4rem;
+    }
+
+    .statement strong {
+        font-family: "NBG-Bold", sans-serif;
+        font-weight: 600;
+    }
+
+    .footer {
+        font-family: "NBG-UltraLight", sans-serif;
+        color: var(--muted);
+        font-size: 0.95rem;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+    }
+
+    .footer a {
+        color: var(--fg);
+        text-decoration: none;
+    }
+
+    .footer a:hover {
+        opacity: 0.8;
+    }
+</style>
+</head>
+
+<body>
+
 <section class="hero">
-	<div class="text-container">
-		<h1 class="editable">Toward the world's <strong>most sophisticated</strong> rocket engine</h1>
-		<p class="subtext editable">even for the smallest one</p>
-		<div class="cta button alt"><a href="{{ site.baseurl }}/contact/">See our goal</a></div>
-		<div>
-			<img src="{{ site.baseurl }}/images/dashboard.png" alt="Screenshot" class="screenshot editable" />
-		</div>
-	</div>
+    <div class="content">
+
+        <img src="logo-single-white.svg" alt="Kspace" class="logo">
+
+
+        <h1>Kspace</h1>
+
+        <div class="tagline">
+            making space industry <em>bidirectional</em><br>
+            with dedicated <em>in-orbit services</em>
+        </div>
+
+        <div class="divider"></div>
+
+        <div class="statement">
+            <strong>Garbage</strong>  up  <strong><em>there</em></strong>,<br>
+            <strong>Heritage</strong>  down  <strong><em>here</em></strong>.
+        </div>
+
+        <div class="tagline">
+            Bringing humanity's greatest achievements back from the orbital graveyard<br>
+            through dedicated, empty rocket launches. <br>
+            Developing the world's most efficient small-lift rockets.
+            <!-- The world's most efficient small-lift rocket is being developed in our laboratory.  -->
+        </div>
+
+
+
+        <div class="footer">
+            <div style="margin-bottom:16px;">
+                <em>coming soon</em>
+            </div>
+
+            <a href="mailto:kspace@snu.ac.kr">
+                kspace@snu.ac.kr&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;Suwon, Korea
+            </a>
+        </div>
+
+    </div>
 </section>
 
-<div class="content">
-	<section>
-		<div class="container flex">
-			<div class="text editable">
-				<h2>Satellites becomes <strong>smaller</strong> and <strong>cheaper</strong>. 
-				Why the rocket should be still massive?
-				<strong>double</strong> our sales revenue?</h2>
-				<p> To make the space accessible for everyone, one needs the very outperforming small rocket engine; even though, technical barriers limit the choices. </p>
-			</div>
-			<div class="image">
-				<img src="{{ site.baseurl }}/images/dashboard.png" alt="Screenshot" class="screenshot editable" />
-			</div>
-		</div>
-	</section>
-
-	<section>
-		<div class="container flex">
-			<div class="text editable">
-				<h2>How can I <strong>keep track</strong> of my sales team?</h2>
-				<p>Hydra learns your business. By analyzing your sales data, Hydra optimizes your sales process and show you where you should be spending your resources.</p>
-			</div>
-			<div class="image">
-				<img src="{{ site.baseurl }}/images/dashboard.png" alt="Screenshot" class="screenshot editable" />
-			</div>
-		</div>
-	</section>
-
-	<section>
-		<div class="container flex">
-			<div class="text editable">
-				<h2>How can I <strong>forecast</strong> the next 90 days?</h2>
-				<p>Hydra learns your business. By analyzing your sales data, Hydra optimizes your sales process and show you where you should be spending your resources.</p>
-			</div>
-			<div class="image">
-				<img src="{{ site.baseurl }}/images/dashboard.png" alt="Screenshot" class="screenshot editable" />
-			</div>
-		</div>
-	</section>
-
-	<section class="testimonial">
-		<div class="container flex">
-			<div class="testimonial-block">
-				<div class="square-image"><img src="https://source.unsplash.com/6anudmpILw4/600x400" alt="Jim James" class="editable"></div>
-				<blockquote>
-					<p class="editable">Hydra has shaped the business we have today. We have a repeatable sales process and a strategy to scale our team. I recommend Hydra to any business looking to improve their sales.</p>
-					<p class="editable author">Jim James - CEO of Global Corp.</p>
-				</blockquote>
-			</div>
-		</div>
-	</section>
-
-	<section class="bottom-cta">
-		<h2 class="editable"><strong>Improve</strong> your sales process today</h2>
-		<div class="button alt"><a href="#">Get Started Free</a></div>
-	</section>
-</div>
+</body>
+</html>
